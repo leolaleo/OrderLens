@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="384" viewBox="0 0 1220 384" font-family="DejaVu Sans, sans-serif">
+<rect width="100%" height="100%" rx="22" fill="#141518"/>
+<text x="43" y="53" font-size="27" font-weight="700" fill="#f5f5f5" >Which outcomes were available?</text>
+<text x="44" y="90" font-size="19" font-weight="500" fill="#c3c5ca" >Split by approval time. Fit only on outcomes recorded before the relevant cutoff.</text>
+<rect x="44" y="126" width="489" height="89" rx="11" fill="#ffa45c"/>
+<text x="60" y="161" font-size="20" font-weight="700" fill="#17191c" >Train</text>
+<text x="60" y="191" font-size="16" font-weight="500" fill="#25282d" >First 60%</text>
+<rect x="541" y="126" width="168" height="89" rx="11" fill="#7dced4"/>
+<text x="557" y="161" font-size="20" font-weight="700" fill="#17191c" >Select</text>
+<text x="557" y="191" font-size="16" font-weight="500" fill="#25282d" >Early validation</text>
+<rect x="717" y="126" width="171" height="89" rx="11" fill="#7dced4"/>
+<text x="733" y="161" font-size="20" font-weight="700" fill="#17191c" >Check fit</text>
+<text x="733" y="191" font-size="16" font-weight="500" fill="#25282d" >Later validation</text>
+<rect x="896" y="126" width="280" height="89" rx="11" fill="#f0e6d9"/>
+<text x="912" y="161" font-size="20" font-weight="700" fill="#17191c" >Test</text>
+<text x="912" y="191" font-size="16" font-weight="500" fill="#25282d" >Latest 20%</text>
+<text x="44" y="267" font-size="16" font-weight="700" fill="#ffa45c" >Example</text>
+<text x="150" y="267" font-size="18" font-weight="500" fill="#c3c5ca" >An order approved before the training cutoff arrives after it.</text>
+<text x="150" y="302" font-size="18" font-weight="500" fill="#f5f5f5" >Exclude its label from training. Its outcome can inform future orders after delivery.</text>
+<text x="44" y="352" font-size="15" font-weight="500" fill="#a8abb5" >Diagram is schematic. Counts depend on the time each delivery was observed.</text>
+</svg>

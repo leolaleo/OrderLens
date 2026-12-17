@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="395" viewBox="0 0 1220 395" font-family="DejaVu Sans, sans-serif">
+<rect width="100%" height="100%" rx="22" fill="#141518"/>
+<text x="42" y="53" font-size="30" font-weight="700" fill="#f5f5f5" >OrderLens</text>
+<text x="239" y="52" font-size="21" font-weight="500" fill="#c3c5ca" >/   From order approval to a weekly review list</text>
+<rect x="42" y="88" width="254" height="154" rx="11" fill="#222429"/>
+<text x="60" y="119" font-size="16" font-weight="700" fill="#ffa45c" >01</text>
+<text x="60" y="153" font-size="21" font-weight="700" fill="#f5f5f5" >Olist orders</text>
+<text x="60" y="188" font-size="16" font-weight="500" fill="#c3c5ca" >7 source tables</text>
+<text x="60" y="214" font-size="16" font-weight="500" fill="#c3c5ca" >1 row per order</text>
+<path d="M 303 165 H 328 m -7 -6 l 7 6 l -7 6" stroke="#a3a7b0" fill="none" stroke-width="2"/>
+<rect x="336" y="88" width="254" height="154" rx="11" fill="#222429"/>
+<text x="354" y="119" font-size="16" font-weight="700" fill="#ffa45c" >02</text>
+<text x="354" y="153" font-size="21" font-weight="700" fill="#f5f5f5" >At approval</text>
+<text x="354" y="188" font-size="16" font-weight="500" fill="#c3c5ca" >25 input features</text>
+<text x="354" y="214" font-size="16" font-weight="500" fill="#c3c5ca" >Earlier deliveries only</text>
+<path d="M 597 165 H 622 m -7 -6 l 7 6 l -7 6" stroke="#a3a7b0" fill="none" stroke-width="2"/>
+<rect x="630" y="88" width="254" height="154" rx="11" fill="#222429"/>
+<text x="648" y="119" font-size="16" font-weight="700" fill="#ffa45c" >03</text>
+<text x="648" y="153" font-size="21" font-weight="700" fill="#f5f5f5" >Fit and select</text>
+<text x="648" y="188" font-size="16" font-weight="500" fill="#c3c5ca" >Logistic regression</text>
+<text x="648" y="214" font-size="16" font-weight="500" fill="#c3c5ca" >XGBoost</text>
+<path d="M 891 165 H 916 m -7 -6 l 7 6 l -7 6" stroke="#a3a7b0" fill="none" stroke-width="2"/>
+<rect x="924" y="88" width="254" height="154" rx="11" fill="#222429"/>
+<text x="942" y="119" font-size="16" font-weight="700" fill="#ffa45c" >04</text>
+<text x="942" y="153" font-size="21" font-weight="700" fill="#f5f5f5" >Rank each week</text>
+<text x="942" y="188" font-size="16" font-weight="500" fill="#c3c5ca" >Top 10% by score</text>
+<text x="942" y="214" font-size="16" font-weight="500" fill="#c3c5ca" >ID breaks ties</text>
+<path d="M 1051 242 V 271 m -6 -7 l 6 7 l 6 -7" stroke="#98a1ab" stroke-width="2" fill="none"/>
+<rect x="42" y="277" width="1136" height="83" rx="11" fill="#1c3035"/>
+<text x="66" y="310" font-size="19" font-weight="700" fill="#7dced4" >05   /   Evaluate the shortlist</text>
+<text x="66" y="339" font-size="17" font-weight="500" fill="#c3c5ca" >Compare with shortest promise and random review at the same capacity.</text>
+<text x="879" y="311" font-size="18" font-weight="700" fill="#f5f5f5" >5 rolling windows</text>
+<text x="879" y="339" font-size="17" font-weight="500" fill="#c3c5ca" >Latest 20% separately</text>
+</svg>
